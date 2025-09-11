@@ -114,3 +114,8 @@ Brief description on each module
 - `module_constitutive_law`: Compute the stress measure (i.e. PK1 stress) based on the input deformation measure (i.e. deformation gradient).
 `module_int_halfstep`: This module contains the half-step algorithm for the integration of the equations of motion
 - `module_output`: All output in one place.
+
+## Code Availability and Licensing
+The source code developed for this study will be made publicly available and distributed under the terms of the MIT License, which permits reuse, modification, and distribution. We encourage researchers to use and build upon this code for their own work. If you do so, we kindly ask that you acknowledge this contribution by citing our paper.
+
+<a href="https://doi.org/10.1016/j.cma.2025.118340" target="_blank">Xuan Hu, Hailong Chen, Shaofan Li, A unified framework of bond-associated peridynamic material correspondence models: Formulation and evaluation. Computer Methods in Applied Mechanics and Engineering 443 (2025): 118340</a>
