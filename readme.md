@@ -74,22 +74,30 @@
 
 For a given bond $\boldsymbol\xi$, the generalized bond-associated deformation gradient has the following expression:
 
-$$\mathbf{F}_{\boldsymbol\xi} = \left[\int_{\mathcal{H}_{\boldsymbol\xi}} \underline{\omega}\langle\boldsymbol\xi'\rangle \underline{\mathbf y}'\otimes \boldsymbol{\xi}'~\mathrm{d}V_{\mathbf{X''}}\right]\mathbf{K}^{-1}_{\boldsymbol\xi}\underline{\mathbf A}\langle\boldsymbol\xi\rangle + \underline{\mathbf B}\langle\boldsymbol\xi \rangle$$
+<img src="./pics/deformation_gradient.png" alt="deformation_gradient" width="650"/>
+
+<!-- $$\mathbf{F}_{\boldsymbol\xi} = \left[\int_{\mathcal{H}_{\boldsymbol\xi}} \underline{\omega}\langle\boldsymbol\xi'\rangle \underline{\mathbf y}'\otimes \boldsymbol{\xi}'~\mathrm{d}V_{\mathbf{X''}}\right]\mathbf{K}^{-1}_{\boldsymbol\xi}\underline{\mathbf A}\langle\boldsymbol\xi\rangle + \underline{\mathbf B}\langle\boldsymbol\xi \rangle$$
 
 with
 
 $$\mathbf{K}_{\boldsymbol\xi}=\int_{\mathcal{H}_{\boldsymbol\xi}} \underline{\omega}\langle\boldsymbol\xi'\rangle \boldsymbol{\xi}'\otimes\boldsymbol{\xi}'~\mathrm{d}V_{\mathbf X''}$$
 
-where the subscript $\boldsymbol\xi$ indicates that the quantities are associated with the bond $\boldsymbol\xi$ that connects material point $\mathbf X$ and $\mathbf X'$, $\boldsymbol\xi'$ is an arbitrary bond connecting $\mathbf X$ and $\mathbf X''$ within the horizon of bond $\boldsymbol\xi$, i.e. $\mathcal{H}_{\boldsymbol\xi}$, $\underline{\omega}$ is a state-valued influence function, $\underline{\mathbf y}'$ denotes the deformed state of bond $\boldsymbol\xi$, and $\otimes$ indicates tensor product. This generalized formula can be adapted into various forms proposed in the literature by specifying $\mathcal{H}_{\boldsymbol\xi}, \underline{\omega}\langle\boldsymbol\xi'\rangle, \mathbf A\langle\boldsymbol\xi\rangle, \mathbf B\langle\boldsymbol\xi\rangle$.
+where the subscript $\boldsymbol\xi$ indicates that the quantities are associated with the bond $\boldsymbol\xi$ that connects material point $\mathbf X$ and $\mathbf X'$, $\boldsymbol\xi'$ is an arbitrary bond connecting $\mathbf X$ and $\mathbf X''$ within the horizon of bond $\boldsymbol\xi$, i.e. $\mathcal{H}_{\boldsymbol\xi}$, $\underline{\omega}$ is a state-valued influence function, $\underline{\mathbf y}'$ denotes the deformed state of bond $\boldsymbol\xi$, and $\otimes$ indicates tensor product. This generalized formula can be adapted into various forms proposed in the literature by specifying $\mathcal{H}_{\boldsymbol\xi}, \underline{\omega}\langle\boldsymbol\xi'\rangle, \mathbf A\langle\boldsymbol\xi\rangle, \mathbf B\langle\boldsymbol\xi\rangle$. -->
 
 ### B. Unified bond force density state
 
 the unified force density state based on the unified bond-associated deformation gradient is obtained based on the work conjugate relation as
-$$\underline{\mathbf T}\langle\boldsymbol\xi\rangle = \left[\int_{\mathcal{H}_{\boldsymbol\xi}}\underline{\mathrm w}(\mathbf X'')\underline{\omega}\langle\boldsymbol\xi\rangle\mathbf P_{\boldsymbol\xi'}\underline{\mathbf A}^T\langle\boldsymbol\xi'\rangle\mathbf K_{\boldsymbol\xi}^{-1}~\mathrm{d}V_{\mathbf X''}\right]\boldsymbol\xi + \int_{\mathcal{H}_{\boldsymbol\xi}}\underline{\mathrm w}(\mathbf X'')\hat{\delta}\left[\boldsymbol\xi-\boldsymbol\xi'\right]\mathbf P_{\boldsymbol\xi'}:\nabla_{\underline{\mathbf y}}\underline{\mathbf B}\langle\boldsymbol\xi'\rangle~\mathrm{d}V_{\mathbf X''}$$
-where $\underline{\mathrm w}(\mathbf X'')$ is a scalar weight function that satisfies $\int_{\mathcal{H}_{\boldsymbol\xi}}\underline{\mathrm w}(\mathbf X')~\mathrm{d}V_{\mathbf X'} = 1$, $\mathbf P_{\boldsymbol\xi'}$ is the first Piola-Kirchhoff stress (PK1 stress) corresponding to $\mathbf F_{\boldsymbol\xi'}$, i.e. $\mathbf P_{\boldsymbol\xi'}=\frac{\partial W}{\partial \mathbf F_{\boldsymbol\xi}}$. $\hat{\delta}\left[\bullet\right]$ represents the Dirac delta function.
+
+<img src="./pics/force_state.png" alt="force_state" width="650"/>
+<!-- $$\underline{\mathbf T}\langle\boldsymbol\xi\rangle = \left[\int_{\mathcal{H}_{\boldsymbol\xi}}\underline{\mathrm w}(\mathbf X'')\underline{\omega}\langle\boldsymbol\xi\rangle\mathbf P_{\boldsymbol\xi'}\underline{\mathbf A}^T\langle\boldsymbol\xi'\rangle\mathbf K_{\boldsymbol\xi}^{-1}~\mathrm{d}V_{\mathbf X''}\right]\boldsymbol\xi + \int_{\mathcal{H}_{\boldsymbol\xi}}\underline{\mathrm w}(\mathbf X'')\hat{\delta}\left[\boldsymbol\xi-\boldsymbol\xi'\right]\mathbf P_{\boldsymbol\xi'}:\nabla_{\underline{\mathbf y}}\underline{\mathbf B}\langle\boldsymbol\xi'\rangle~\mathrm{d}V_{\mathbf X''}$$
+where $\underline{\mathrm w}(\mathbf X'')$ is a scalar weight function that satisfies $\int_{\mathcal{H}_{\boldsymbol\xi}}\underline{\mathrm w}(\mathbf X')~\mathrm{d}V_{\mathbf X'} = 1$, $\mathbf P_{\boldsymbol\xi'}$ is the first Piola-Kirchhoff stress (PK1 stress) corresponding to $\mathbf F_{\boldsymbol\xi'}$, i.e. $\mathbf P_{\boldsymbol\xi'}=\frac{\partial W}{\partial \mathbf F_{\boldsymbol\xi}}$. $\hat{\delta}\left[\bullet\right]$ represents the Dirac delta function. -->
+
 ### C. Governing Equation
 The equation of motion for the unified framework of bond-associated material correspondence models is the same as that for the conventional model proposed by Silling et al. (2007), which writes
-$$\rho(\mathbf X)\ddot{\mathbf u}(\mathbf X, t) = \int_{\mathcal H}\bigg\{\underline{\mathbf T}[\mathbf X, t]\langle\boldsymbol\xi\rangle - \underline{\mathbf T}[\mathbf X', t]\langle-\boldsymbol\xi\rangle \bigg\}~\mathrm{d}V_{\mathbf X'} + \mathbf{b}(\mathbf X, t)$$
+
+<img src="./pics/governing_equation.png" alt="governing_equation" width="550"/>
+
+<!-- $$\rho(\mathbf X)\ddot{\mathbf u}(\mathbf X, t) = \int_{\mathcal H}\bigg\{\underline{\mathbf T}[\mathbf X, t]\langle\boldsymbol\xi\rangle - \underline{\mathbf T}[\mathbf X', t]\langle-\boldsymbol\xi\rangle \bigg\}~\mathrm{d}V_{\mathbf X'} + \mathbf{b}(\mathbf X, t)$$ -->
 
 ## Code Structure
 This code is organized into modular components so physics models, numerics, and I/O stay decoupled and easy to maintain. The structure of some main modules is presented in the following picture:
