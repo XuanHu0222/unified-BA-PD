@@ -73,9 +73,13 @@
 ### A. Unified bond-associated deformation gradient
 
 For a given bond $\boldsymbol\xi$, the generalized bond-associated deformation gradient has the following expression:
+
 $$\mathbf{F}_{\boldsymbol\xi} = \left[\int_{\mathcal{H}_{\boldsymbol\xi}} \underline{\omega}\langle\boldsymbol\xi'\rangle \underline{\mathbf y}'\otimes \boldsymbol{\xi}'~\mathrm{d}V_{\mathbf{X''}}\right]\mathbf{K}^{-1}_{\boldsymbol\xi}\underline{\mathbf A}\langle\boldsymbol\xi\rangle + \underline{\mathbf B}\langle\boldsymbol\xi \rangle$$
+
 with
+
 $$\mathbf{K}_{\boldsymbol\xi}=\int_{\mathcal{H}_{\boldsymbol\xi}} \underline{\omega}\langle\boldsymbol\xi'\rangle \boldsymbol{\xi}'\otimes\boldsymbol{\xi}'~\mathrm{d}V_{\mathbf X''}$$
+
 where the subscript $\boldsymbol\xi$ indicates that the quantities are associated with the bond $\boldsymbol\xi$ that connects material point $\mathbf X$ and $\mathbf X'$, $\boldsymbol\xi'$ is an arbitrary bond connecting $\mathbf X$ and $\mathbf X''$ within the horizon of bond $\boldsymbol\xi$, i.e. $\mathcal{H}_{\boldsymbol\xi}$, $\underline{\omega}$ is a state-valued influence function, $\underline{\mathbf y}'$ denotes the deformed state of bond $\boldsymbol\xi$, and $\otimes$ indicates tensor product. This generalized formula can be adapted into various forms proposed in the literature by specifying $\mathcal{H}_{\boldsymbol\xi}, \underline{\omega}\langle\boldsymbol\xi'\rangle, \mathbf A\langle\boldsymbol\xi\rangle, \mathbf B\langle\boldsymbol\xi\rangle$.
 
 ### B. Unified bond force density state
