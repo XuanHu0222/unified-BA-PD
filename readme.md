@@ -50,16 +50,16 @@
         CPD, BHPD, HPPD, BCPD, LMPD, NSPD
 
         Examples:
-        make pwh CPD                      # Build & run bin/pwh_CPD
-        make bar3d nspd                   # Build & run bin/bar3d_NSPD
+        make pwh CPD                       # Build & run bin/pwh_CPD
+        make bar3d nspd                    # Build & run bin/bar3d_NSPD
         make pwh CPD OMP=-fopenmp          # Override OpenMP compile flag
         OMP_NUM_THREADS=8 make pwh CPD     # Run with 8 threads
 
         Utility Targets:
-        make help          Show this help message
-        make clean         Remove object files & module files
-        make veryclean     Remove all build artifacts, bin/, and lib/
-        make buildlib      Build only the static library (no executable)
+        make help          # Show this help message
+        make clean         # Remove object files & module files
+        make veryclean     # Remove all build artifacts, bin/, and lib/
+        make lib           # Build only the static library (no executable)
 
         Notes:
         - Input files are automatically copied from pd_input/
